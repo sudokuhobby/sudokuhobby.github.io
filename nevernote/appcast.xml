@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nevernote appcast v1.0 -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Nevernote</title>
+    <item>
+      <title>Version 0.4.6</title>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0800</pubDate>
+      <sparkle:version>0.4.6</sparkle:version>
+      <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+      <enclosure url="https://sudokuhobby.github.io/nevernote/Nevernote.zip" sparkle:edSignature="Wymuvlvl3hhuNeQNoOv5ZWAgb2Sg/VRVN1PMHmd3A102J/7YX9JLcOG81m8TRyE39t9pvHoiLHuzA+Dj69BoCg==" length="2338724" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
