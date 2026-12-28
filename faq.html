@@ -1,0 +1,260 @@
+<!doctype html>
+<!-- Sudoku Hobby FAQ & Feedback page - version 1.0 (27 Dec 2026) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku Hobby · FAQ & Feedback</title>
+<meta name="description" content="Every setting in Sudoku Hobby explained: what it does, why it is there, an example and a tip.">
+<style>
+  :root {
+    --bg: #F6F3EA; --surface: #ECE8DF; --card: #FCFBF7; --text: #2C2C2A;
+    --quiet: #5F5E5A; --accent: #2F64A8; --tip: #E8EEF6; --line: rgba(0,0,0,0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616; --surface: #232323; --card: #1D1D1D; --text: #EDEDEA;
+      --quiet: #B4B2AC; --accent: #7FA8E0; --tip: #1F2A38; --line: rgba(255,255,255,0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px; line-height: 1.5;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { text-align: center; padding: 8px 0 24px; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  .tagline { font-family: Georgia, "Times New Roman", serif; font-style: italic; color: var(--quiet); margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 20px 0 8px; }
+  nav a {
+    color: var(--accent); text-decoration: none; background: var(--surface);
+    padding: 8px 14px; border-radius: 10px; font-size: 15px;
+  }
+  h2 { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--quiet); margin: 36px 0 10px 6px; }
+  .setting { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 10px; }
+  .setting h3 { font-size: 18px; margin: 0 0 4px; }
+  .setting p { margin: 6px 0; }
+  .label { font-weight: 600; }
+  .why { color: var(--quiet); }
+  .tip {
+    background: var(--tip); border-radius: 10px; padding: 10px 12px; margin-top: 10px;
+  }
+  .tip::before { content: "Tip: "; font-weight: 600; color: var(--accent); }
+  .levels { margin: 8px 0 0; padding-left: 20px; }
+  .levels li { margin: 4px 0; }
+  .ask {
+    background: var(--surface); border-radius: 18px; padding: 24px 20px; text-align: center; margin-top: 40px;
+  }
+  .ask h2 { margin: 0 0 8px; text-transform: none; letter-spacing: 0; font-size: 22px; color: var(--text); }
+  .ask p { margin: 6px auto 16px; max-width: 520px; }
+  .button {
+    display: inline-block; min-height: 48px; line-height: 48px; padding: 0 26px; border-radius: 12px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 17px;
+  }
+  .button.quiet { background: var(--card); color: var(--text); border: 1px solid var(--line); }
+  footer { text-align: center; color: var(--quiet); font-size: 14px; margin-top: 40px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Sudoku Hobby</h1>
+  <p class="tagline">Every setting explained. Pick exactly the help you want.</p>
+  <nav aria-label="Sections">
+    <a href="#rate">Rate the app</a>
+    <a href="#playing">Playing</a>
+    <a href="#notes">Notes and input</a>
+    <a href="#helpers">Helpers</a>
+    <a href="#layout">Layout</a>
+    <a href="#look">Look</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+</header>
+
+<section class="ask" id="rate">
+  <h2>My eternal gratitude goes out to you!</h2>
+  <p>A rating goes a long way in keeping the app available and updated. Thank you from the bottom of my heart for purchasing Sudoku Hobby. You would make my day if you would leave some kind words about the app. Your rating helps to keep the app in the app store.</p>
+  <a class="button" href="https://apps.apple.com/app/id6840923305?action=write-review">Rate Sudoku Hobby</a>
+</section>
+
+<h2 id="playing">Playing</h2>
+
+<div class="setting">
+  <h3>Show time</h3>
+  <p>The clock above the board. Tap it to pause.</p>
+  <p class="why"><span class="label">Why:</span> some players race their best time, others just want a calm puzzle.</p>
+  <p><span class="label">Example:</span> turn it off for a relaxed game on the train. The time still counts for your statistics.</p>
+  <div class="tip">Your game is saved after every move, so you can close the app any time.</div>
+</div>
+
+<div class="setting">
+  <h3>Mistake limit</h3>
+  <p>Turn this on to allow up to three mistakes. The fourth ends the puzzle.<p> <p>Starts with your next puzzle.</p>
+  <p class="why"><span class="label">Why:</span> it makes every number count, like a real challenge.</p>
+  <p><span class="label">Example:</span> after your third mistake a warning shows: one more ends this puzzle.</p>
+  <div class="tip">Turn it on once Hard feels easy. It changes how carefully you play.</div>
+</div>
+
+<div class="setting">
+  <h3>Pen and Paper</h3>
+  <p>No help and no checks until the grid is completely full. Then you tap Check to see if you got it right. Starts with your next puzzle.</p>
+  <p class="why"><span class="label">Why:</span> this is sudoku the way it was in the booklets your mom used to play. Just you and the grid, nothing else.</p>
+  <p><span class="label">Example:</span> mistakes are not shown, numbers left count every number you placed, and Smart Notes is off.</p>
+  <div class="tip">Pen and Paper games have their own statistics, so your normal best times stay separate.</div>
+</div>
+
+<div class="setting">
+  <h3>Finish for me</h3>
+  <p>With 6 or fewer cells left and no mistakes on the board, a Finish bar fills them in.</p>
+  <p class="why"><span class="label">Why:</span> the last few cells are often obvious. This saves you the taps.</p>
+  <div class="tip">Turn it off if you like placing the very last number yourself.</div>
+</div>
+
+<h2 id="notes">Notes and input</h2>
+
+<div class="setting">
+  <h3>Default input</h3>
+  <p>The input the app jumps back to after each number: Normal, Corner notes, Centre notes or Highlight.</p>
+  <p class="why"><span class="label">Why:</span> most players either place numbers or write notes most of the time. Pick the one you use most as default.</p>
+  <p><span class="label">Example:</span> set it to Corner notes. Tap Normal, place a 5, and the app goes back to Corner notes by itself.</p>
+  <div class="tip">Double-tap an input button to lock it. Tap it again to unlock. A small lock shows while it is locked.</div>
+</div>
+
+<div class="setting">
+  <h3>Smart Notes</h3>
+  <p>How much the app helps with your notes. Three levels:</p>
+  <ul class="levels">
+    <li><span class="label">Off:</span> notes stay exactly as you write them. Nothing is cleared or blocked.</li>
+    <li><span class="label">Auto-Clear:</span> when you place a number, that note is cleared from its row, column and box. You can still write any note you like.</li>
+    <li><span class="label">Full:</span> like Auto-Clear, and notes that clash with a placed number are blocked.</li>
+  </ul>
+  <p class="why"><span class="label">Why:</span> some players want the tidying done for them, but still want to make their own notes, even wrong ones.</p>
+  <p><span class="label">Example:</span> with Auto-Clear you place an 8, and every 8 note in that row, column and box disappears. You can still write an 8 note next to by mistake.</p>
+  <div class="tip">Auto-Clear is a good middle: less tidying, but you still do the thinking.</div>
+</div>
+
+<div class="setting">
+  <h3>Corner notes</h3>
+  <p>Small numbers in fixed spots in a cell: 1 top left up to 9 bottom right.</p>
+  <p class="why"><span class="label">Why:</span> to keep track of what could still go in a cell.</p>
+  <div class="tip">Double-tap a cell with only one note to fill in that number.</div>
+</div>
+
+<div class="setting">
+  <h3>Centre notes</h3>
+  <p>The only options left for a cell, written in the middle.</p>
+  <p class="why"><span class="label">Why:</span> handy when only two options are left, for example a pair of 5 and 8. It shows clearly that this cell has only 2 options left.</p>
+  <div class="tip">A centre note replaces the same corner note in that cell, so the cell stays readable.</div>
+</div>
+
+<div class="setting">
+  <h3>Highlight colours</h3>
+  <p>Colour a cell yellow, green or pink. Tap the same colour again to remove it.</p>
+  <p class="why"><span class="label">Why:</span>Some players in the higher levels highlight cells as a reminder, or to show a link between cells.</p>
+  <div class="tip">Clear removes all notes and colours at once, after a check that you're sure.</div>
+</div>
+
+<div class="setting">
+  <h3>Show tips again</h3>
+  <p>The first time you use a button, a short tip explains it. One tap closes it.</p>
+  <div class="tip">Missed a tip? Settings → Show tips again brings them all back.</div>
+</div>
+
+<h2 id="helpers">Helpers</h2>
+
+<div class="setting">
+  <h3>Show row, column and box</h3>
+  <p>Shades the lines around the selected cell.</p>
+  <p class="why"><span class="label">Why:</span> just a visual aid to see at a glance where a number can't go.</p>
+</div>
+
+<div class="setting">
+  <h3>Spot matching numbers</h3>
+  <p>Marks every cell and note with the same number as the selected cell.</p>
+  <p><span class="label">Example:</span> tap a 4 and every 4 on the board lights up, notes too.</p>
+  <div class="tip">Combine it with Pin to work on one number across the whole grid.</div>
+</div>
+
+<div class="setting">
+  <h3>Numbers left</h3>
+  <p>A small count under each number key.</p>
+  <p><span class="label">Example:</span> a 2 under the 7 means two 7s are still to place. A finished number gets a check mark.</p>
+</div>
+
+<h2 id="layout">Layout</h2>
+
+<div class="setting">
+  <h3>Keypad position in landscape</h3>
+  <p>Where the keypad goes when the screen is wider than it is tall.</p>
+  <ul class="levels">
+    <li><span class="label">Below</span> (iPad): under the grid, just like when you hold it in portrait.</li>
+    <li><span class="label">Left</span> or <span class="label">Right</span>: beside the grid for easy input.</li>
+  </ul>
+  <p class="why"><span class="label">Why:</span> left-handed and right-handed players hold the device differently.</p>
+  <div class="tip">On iPhone, turn your phone sideways for a bigger grid with the keys beside it.</div>
+</div>
+
+<div class="setting">
+  <h3>Keypad rows</h3>
+  <p>The number keys in 2 rows (1 to 5, then 6 to 9 and Pin) or in 1 row of 9.</p>
+  <p class="why"><span class="label">Why:</span> 2 rows gives bigger keys, 1 row gives a bigger grid.</p>
+  <div class="tip">With 1 row, Pin moves up to the toolbar.</div>
+</div>
+
+<h2 id="look">Look</h2>
+
+<div class="setting">
+  <h3>Hide finished numbers</h3>
+  <p>Off: finished numbers turn grey on the keypad. On: they disappear.</p>
+</div>
+
+<div class="setting">
+  <h3>Number size and Note size</h3>
+  <p>Small, Medium or Large, for the numbers and for the notes in the grid.</p>
+  <div class="tip">Large notes are easier to read on iPhone, small notes leave more room on a busy cell.</div>
+</div>
+
+<div class="setting">
+  <h3>Bold given numbers</h3>
+  <p>The starting numbers in bold, so you can tell them apart from your own.</p>
+</div>
+
+<div class="setting">
+  <h3>Colours</h3>
+  <p>Paper, Black, or Custom. With Custom you pick your own background, grid lines, given numbers and your numbers and notes.</p>
+  <div class="tip">"Back to the starting colours" undoes your custom colours in one tap.</div>
+</div>
+
+<h2>Good to know</h2>
+
+<div class="setting">
+  <h3>Pin</h3>
+  <p>Tap Pin, then a number. Every cell you tap now gets that number, until you tap Pin again or all 9 are placed. Handy for when you want to finish one number on the whole grid.</p>
+</div>
+
+<div class="setting">
+  <h3>Do we really not collect any data?</h3>
+  <p>No ads, no tracking, no account. It almost sounds too good to be true. <p>Is it still possible in 2027 to have app developers who don't want your data?<p>
+  <p>I wanted an app that is easy on my battery and that I can play offline as a hobby. Not as a business or for shareholders. The less it tracks, the easier it is on the battery. I played 48 mins for 2% battery life. I hope you can do that too.<p>
+  <p>Your games and statistics stay on your device. You will never see ads or challenges that you have to click through to get back into a game.<p>
+  Sounds to good to be true? Tell a friend. They could also use a quiet sudoku hobby.</p>
+</div>
+
+<section class="ask" id="feedback">
+  <h2>Ideas or problems?</h2>
+  <p>Since Sudoku Hobby doesn't track; Please report your findings or wishes through this email. Found a bug, missing a setting, or just want to say hello? Every message is read.</p>
+  <a class="button quiet" href="mailto:metubria@gmail.com?subject=Sudoku%20Hobby%20feedback">Send feedback</a>
+</section>
+
+<footer>
+  <p><a href="https://apps.apple.com/app/id6840923305">Sudoku Hobby on the App Store</a> · <a href="./#privacy">Privacy</a></p>
+  <p>FAQ version 1.0</p>
+</footer>
+
+</main>
+</body>
+</html>
